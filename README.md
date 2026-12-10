@@ -21,6 +21,7 @@
 | [0539-minimum-time-difference](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0539-minimum-time-difference) |
 | [0692-top-k-frequent-words](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0692-top-k-frequent-words) |
 | [0724-find-pivot-index](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0724-find-pivot-index) |
+| [0912-sort-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0912-sort-an-array) |
 | [1254-number-of-closed-islands](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1254-number-of-closed-islands) |
 | [1512-number-of-good-pairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1512-number-of-good-pairs) |
 | [1598-crawler-log-folder](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1598-crawler-log-folder) |
@@ -73,6 +74,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0539-minimum-time-difference](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0539-minimum-time-difference) |
 | [0692-top-k-frequent-words](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0692-top-k-frequent-words) |
+| [0912-sort-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0912-sort-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Math
 |  |
@@ -119,6 +121,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0347-top-k-frequent-elements) |
+| [0912-sort-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0912-sort-an-array) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Counting
 |  |
@@ -155,6 +158,7 @@
 | [0347-top-k-frequent-elements](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0692-top-k-frequent-words) |
+| [0912-sort-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0912-sort-an-array) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Bucket Sort
 |  |
@@ -162,6 +166,7 @@
 | [0347-top-k-frequent-elements](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0692-top-k-frequent-words) |
+| [0912-sort-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0912-sort-an-array) |
 ## Quickselect
 |  |
 | ------- |
@@ -308,4 +313,16 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0056-merge-intervals) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
