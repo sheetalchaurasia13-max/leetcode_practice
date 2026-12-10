@@ -24,6 +24,7 @@
 | [1254-number-of-closed-islands](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1254-number-of-closed-islands) |
 | [1512-number-of-good-pairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1512-number-of-good-pairs) |
 | [1598-crawler-log-folder](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1598-crawler-log-folder) |
+| [2295-replace-elements-in-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2295-replace-elements-in-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2553-separate-the-digits-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -48,6 +49,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0692-top-k-frequent-words) |
 | [1512-number-of-good-pairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1512-number-of-good-pairs) |
+| [2295-replace-elements-in-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2295-replace-elements-in-an-array) |
 | [3934-smallest-unique-subarray](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
 |  |
@@ -140,6 +142,7 @@
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0844-backspace-string-compare) |
+| [2295-replace-elements-in-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2295-replace-elements-in-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2553-separate-the-digits-in-an-array) |
 | [3360-stone-removal-game](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3360-stone-removal-game) |
 ## Trie
