@@ -62,6 +62,7 @@
 | [0283-move-zeroes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0287-find-the-duplicate-number) |
 | [0844-backspace-string-compare](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0844-backspace-string-compare) |
+| [3983-subsequence-after-one-replacement](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -118,6 +119,7 @@
 | [2409-count-days-spent-together](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2409-count-days-spent-together) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
