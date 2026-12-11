@@ -1,21 +1,23 @@
 class Solution {
 public:
     int subarraySum(vector<int>& nums, int k) {
-        unordered_map<int, int> prefix;
-        // prefix.reserve(nums.size() * 2); 
+        unordered_map<int,int> mp ; 
 
+        mp[0] = 1 ;  // in starting  , the cumulative sum  = 0 ;
 
+        int sum = 0 ; int count = 0 ;
 
-        prefix[0] = 1; //its a prefix sum
+        for(auto x : nums){
+            sum += x;
 
-        int sum = 0, count = 0;
-        for (int num : nums) {
-            sum += num;
-            if (prefix.count(sum - k)){  // avoids default map insertion
-                count += prefix[sum - k];
-                }
-            prefix[sum]++;
+// logic---
+            if(mp.count(sum - k)) {
+                count += mp[sum-k]; // store its freq   ;
+            }
+
+            mp[sum]++ ; 
         }
-        return count;
+        return count  ;        
+
     }
 };
