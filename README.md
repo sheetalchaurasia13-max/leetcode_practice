@@ -91,6 +91,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0202-happy-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -154,6 +155,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0069-sqrtx) |
 | [0287-find-the-duplicate-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0287-find-the-duplicate-number) |
 | [3934-smallest-unique-subarray](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3934-smallest-unique-subarray) |
 ## Simulation
@@ -371,4 +373,8 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
