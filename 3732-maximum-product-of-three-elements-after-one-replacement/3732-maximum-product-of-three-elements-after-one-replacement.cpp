@@ -6,21 +6,29 @@ public:
 
         long long  n = nums.size() ;
 
-        sort(nums.begin() , nums.end() , [](int a, int b){
-            return abs(a) < abs(b);
-        });
-        
+        // sort(nums.begin() , nums.end() , [](int a, int b){
+        //     return abs(a) < abs(b);
+        // });
 
 
-        long long store = 1LL*nums[n-1]*nums[n-2];
+        //  find max1 and max2 
 
-        return (store > 0 ? store *100000LL : -100000LL*store);
+        long long max1 = 0 ,max2 = 0 ;
 
-       
+        for(auto x : nums){
 
-        
-        
-    }
+            x = abs(x);
+
+            if(max1 <= x){
+                max2 = max1 ;
+                max1 = x; 
+            }
+            else if(max2 <= x) {
+                max2 = x ;
+            }
+        }
+        return abs(max1*max2)*100000LL;  
+     }
 };
 
 
