@@ -20,6 +20,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0539-minimum-time-difference](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0539-minimum-time-difference) |
 | [0560-subarray-sum-equals-k](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0560-subarray-sum-equals-k) |
+| [0654-maximum-binary-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0654-maximum-binary-tree) |
 | [0692-top-k-frequent-words](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0692-top-k-frequent-words) |
 | [0724-find-pivot-index](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0724-find-pivot-index) |
 | [0912-sort-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0912-sort-an-array) |
@@ -130,6 +131,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0347-top-k-frequent-elements) |
+| [0654-maximum-binary-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0654-maximum-binary-tree) |
 | [0912-sort-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0912-sort-an-array) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Counting
@@ -190,6 +192,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0020-valid-parentheses) |
+| [0654-maximum-binary-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0654-maximum-binary-tree) |
 | [0678-valid-parenthesis-string](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0678-valid-parenthesis-string) |
 | [0844-backspace-string-compare](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0856-score-of-parentheses) |
@@ -242,11 +245,13 @@
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0102-binary-tree-level-order-traversal) |
+| [0654-maximum-binary-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0654-maximum-binary-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0102-binary-tree-level-order-traversal) |
+| [0654-maximum-binary-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0654-maximum-binary-tree) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -338,4 +343,12 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0912-sort-an-array) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0654-maximum-binary-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0654-maximum-binary-tree) |
+## Cartesian Tree
+|  |
+| ------- |
+| [0654-maximum-binary-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0654-maximum-binary-tree) |
 <!---LeetCode Topics End-->
