@@ -92,6 +92,7 @@
 | [0013-roman-to-integer](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0202-happy-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -191,6 +192,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0070-climbing-stairs) |
 | [0678-valid-parenthesis-string](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0678-valid-parenthesis-string) |
 | [3665-twisted-mirror-path-count](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -377,4 +379,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0069-sqrtx) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
