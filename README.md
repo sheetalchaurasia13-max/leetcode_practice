@@ -33,6 +33,7 @@
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3665-twisted-mirror-path-count) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3934-smallest-unique-subarray](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3934-smallest-unique-subarray) |
@@ -81,6 +82,7 @@
 | [0692-top-k-frequent-words](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0692-top-k-frequent-words) |
 | [0912-sort-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0912-sort-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
 |  |
 | ------- |
@@ -92,6 +94,7 @@
 | [1512-number-of-good-pairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1512-number-of-good-pairs) |
 | [2409-count-days-spent-together](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3360-stone-removal-game) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -204,6 +207,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bracket Sequences
 |  |
 | ------- |
