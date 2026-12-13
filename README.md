@@ -247,6 +247,7 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0102-binary-tree-level-order-traversal) |
 | [0301-remove-invalid-parentheses](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0301-remove-invalid-parentheses) |
 | [1254-number-of-closed-islands](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1254-number-of-closed-islands) |
@@ -260,6 +261,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0102-binary-tree-level-order-traversal) |
 | [0654-maximum-binary-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0654-maximum-binary-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -268,6 +270,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0102-binary-tree-level-order-traversal) |
 | [0654-maximum-binary-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0654-maximum-binary-tree) |
 ## Bit Manipulation
@@ -287,6 +290,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0101-symmetric-tree) |
 | [1254-number-of-closed-islands](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
