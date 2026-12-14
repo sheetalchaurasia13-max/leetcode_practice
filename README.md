@@ -10,6 +10,7 @@
 | [0056-merge-intervals](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0088-merge-sorted-array) |
+| [0119-pascals-triangle-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0287-find-the-duplicate-number) |
@@ -200,6 +201,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0070-climbing-stairs) |
+| [0119-pascals-triangle-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0119-pascals-triangle-ii) |
 | [0678-valid-parenthesis-string](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0678-valid-parenthesis-string) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3665-twisted-mirror-path-count](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3665-twisted-mirror-path-count) |
