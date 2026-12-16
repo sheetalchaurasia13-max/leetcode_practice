@@ -6,8 +6,8 @@ public:
 
         int n = c.size() ;
            
-           for(int i = 0 ; i< n-1 ; i++) {
-             int val = (c[i] - 'A') +1 ;
+           for(int i = 0 ; i< n ; i++) {
+             int val = (c[i] - 'A') +1 ; // changed into int
 
              int k = n-i-1 ;
 
@@ -18,9 +18,9 @@ public:
              store += val ;
            }
 
-           int val = c[c.size()-1] - 'A' +1 ;
+        //    int val = c[c.size()-1] - 'A' +1 ;
 
-           store += val ;
+        //    store += val ;
 
            return store;         
         
