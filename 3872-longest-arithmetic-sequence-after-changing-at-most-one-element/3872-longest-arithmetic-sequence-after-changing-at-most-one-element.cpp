@@ -2,33 +2,43 @@ class Solution {
 public:
     int longestArithmetic(vector<int>& nums) {
         int n = nums.size();
-        vector<int> L(n, 1), R(n, 1);
+        int result = 3; // 4 <= nums.length <= 10^5
 
-        L[1] = 2;
-        for (int i = 2; i < n; i++)
-            L[i] = (nums[i] - nums[i-1] == nums[i-1] - nums[i-2]) ? L[i-1] + 1 : 2;
+        int len = 2;
 
-        R[n-2] = 2;
-        for (int i = n - 3; i >= 0; i--)
-            R[i] = (nums[i+1] - nums[i] == nums[i+2] - nums[i+1]) ? R[i+1] + 1 : 2;
+        // Explore +1 cases in existing arithmetic subarrays
+        for (int i = 2; i < n; i++) {
+            if (nums[i] - nums[i - 1] == nums[i - 1] - nums[i - 2])
+                len++;
+            else
+                len = 2;
 
-        int ans = 0;
-        for (int i = 0; i < n; i++) {
-            // extend one side by changing nums[i]
-            if (i > 0)     ans = max(ans, L[i-1] + 1);
-            if (i < n - 1) ans = max(ans, R[i+1] + 1);
-
-            // bridge both sides
-            if (i > 0 && i < n - 1) {
-                int diff = nums[i+1] - nums[i-1];
-                if (diff % 2 == 0) {
-                    int d = diff / 2;
-                    int left  = (i - 1 >= 1 && nums[i-1] - nums[i-2] == d) ? L[i-1] : 1;
-                    int right = (i + 2 < n  && nums[i+2] - nums[i+1] == d) ? R[i+1] : 1;
-                    ans = max(ans, left + 1 + right);
-                }
-            }
+            result = max(result, min(n, len + 1));
         }
-        return min(ans, n);
+
+        // Explore merge cases
+        for (int i = 1; i + 1 < n; i++) {
+            int gap = nums[i + 1] - nums[i - 1];
+
+            if (gap % 2 != 0)
+                continue;
+
+            int d = gap / 2;
+
+            if (nums[i] - nums[i - 1] == d)
+                continue;
+
+            int left = 1;
+            for (int j = i - 1; j >= 1 && nums[j] - nums[j - 1] == d; j--)
+                left++;
+
+            int right = 1;
+            for (int j = i + 1; j + 1 < n && nums[j + 1] - nums[j] == d; j++)
+                right++;
+
+            result = max(result, left + 1 + right);
+        }
+
+        return result;
     }
 };
