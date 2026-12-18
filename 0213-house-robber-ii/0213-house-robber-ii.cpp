@@ -1,4 +1,4 @@
-/*class Solution {
+class Solution {
 public:
 
 int rob1(vector<int> &nums , int l ){
@@ -31,7 +31,7 @@ int rob1(vector<int> &nums , int l ){
     }
 };
 
-*/
+/*
         //    ------------------time complexity = o(n) , space = O(n) ;------------------------------------
 
 class Solution {
@@ -71,5 +71,5 @@ public:
            
         
     }
-};
+*/
 
