@@ -26,6 +26,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0539-minimum-time-difference](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0539-minimum-time-difference) |
 | [0560-subarray-sum-equals-k](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0560-subarray-sum-equals-k) |
+| [0646-maximum-length-of-pair-chain](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0654-maximum-binary-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0654-maximum-binary-tree) |
 | [0692-top-k-frequent-words](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0692-top-k-frequent-words) |
 | [0724-find-pivot-index](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0724-find-pivot-index) |
@@ -93,6 +94,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0451-sort-characters-by-frequency) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0539-minimum-time-difference](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0539-minimum-time-difference) |
+| [0646-maximum-length-of-pair-chain](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0692-top-k-frequent-words](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0692-top-k-frequent-words) |
 | [0912-sort-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0912-sort-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -215,6 +217,7 @@
 | [0198-house-robber](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0300-longest-increasing-subsequence) |
+| [0646-maximum-length-of-pair-chain](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0678-valid-parenthesis-string) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -243,6 +246,7 @@
 | ------- |
 | [0330-patching-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0330-patching-array) |
 | [0334-increasing-triplet-subsequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0334-increasing-triplet-subsequence) |
+| [0646-maximum-length-of-pair-chain](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -318,6 +322,7 @@
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0300-longest-increasing-subsequence) |
 | [0334-increasing-triplet-subsequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0334-increasing-triplet-subsequence) |
+| [0646-maximum-length-of-pair-chain](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0646-maximum-length-of-pair-chain) |
 ## Depth-First Search
 |  |
 | ------- |
