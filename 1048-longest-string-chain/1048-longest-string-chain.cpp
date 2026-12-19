@@ -5,7 +5,7 @@ public:
   
             int j = 0 , n = parent.size() , m = child.size()  ;
 
-            if( m >=n || n-m != 1) return false ;
+            if( n != m + 1) return false ;
                     
              for(int i =0 ; i< n ; i++){
 
