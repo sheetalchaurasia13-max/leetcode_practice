@@ -42,6 +42,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2295-replace-elements-in-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2553-separate-the-digits-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2926-maximum-balanced-subsequence-sum](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2926-maximum-balanced-subsequence-sum) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -186,6 +187,7 @@
 | [0069-sqrtx](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0069-sqrtx) |
 | [0287-find-the-duplicate-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0300-longest-increasing-subsequence) |
+| [2926-maximum-balanced-subsequence-sum](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2926-maximum-balanced-subsequence-sum) |
 | [3934-smallest-unique-subarray](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3934-smallest-unique-subarray) |
 ## Simulation
 |  |
@@ -230,6 +232,7 @@
 | [1048-longest-string-chain](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1048-longest-string-chain) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2926-maximum-balanced-subsequence-sum](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2926-maximum-balanced-subsequence-sum) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3665-twisted-mirror-path-count](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3665-twisted-mirror-path-count) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -373,10 +376,12 @@
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [2926-maximum-balanced-subsequence-sum](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2926-maximum-balanced-subsequence-sum) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Segment Tree
 |  |
 | ------- |
+| [2926-maximum-balanced-subsequence-sum](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2926-maximum-balanced-subsequence-sum) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Graph Theory
 |  |
