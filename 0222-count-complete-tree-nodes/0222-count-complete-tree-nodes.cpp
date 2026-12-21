@@ -10,38 +10,35 @@
  * };
  */
 class Solution {
-private:
-    int leftHeight(TreeNode* node) {
-        int h = 0;
-        while (node) {
-            h++;
-            node = node->left;
-        }
-        return h;
-    }
-
-    int rightHeight(TreeNode* node) {
-        int h = 0;
-        while (node) {
-            h++;
-            node = node->right;
-        }
-        return h;
-    }
-
 public:
+int lheight(TreeNode* root){
+    int h = 0 ;
+    
+    while(root){
+        h++ ; 
+       root = root->left ;
+    }
+    return h ;
+}
+
+int rheight(TreeNode* root){
+    int h = 0 ;
+    while(root){
+        h++ ;
+        root = root->right;
+    }
+    return h ;
+}
     int countNodes(TreeNode* root) {
-        if (!root) return 0;
+        
+        if(root == NULL) return 0 ; 
 
-        int lh = leftHeight(root);
-        int rh = rightHeight(root);
+        int lh = lheight(root) ;
+        int rh = rheight(root) ;
 
-        // If leftmost and rightmost depths match, the subtree is a perfect binary tree.
-        if (lh == rh) {
-            return (1 << lh) - 1;
-        }
+        if(lh == rh) return (1 << lh) - 1 ; // using the formula 
 
-        // Otherwise, recurse on both children (at least one branch terminates early).
-        return 1 + countNodes(root->left) + countNodes(root->right);
+        else return 1 + countNodes(root->left) + countNodes(root->right);
+        
     }
 };
