@@ -1,71 +1,52 @@
+#include <cctype>
+#include <cstring>
+#include <string>
+using namespace std;
+
 class Solution {
-private:
-    int f[41][41][2][1000];
+    string a, b;
+    int n, m;
+    bool seen[41][41][2001];  // states already known to fail
+
+    // diff > 0: a has unmatched wildcards; diff < 0: b has them
+    bool dfs(int i, int j, int diff) {
+        if (i == n && j == m) return diff == 0;
+
+        bool& visited = seen[i][j][diff + 1000];
+        if (visited) return false;
+        visited = true;
+
+        if (i < n && isdigit(a[i])) {
+            int value = 0;
+            for (int k = i; k < n && isdigit(a[k]); ++k) {
+                value = value * 10 + (a[k] - '0');
+                if (dfs(k + 1, j, diff + value)) return true;
+            }
+            return false;
+        }
+
+        if (j < m && isdigit(b[j])) {
+            int value = 0;
+            for (int k = j; k < m && isdigit(b[k]); ++k) {
+                value = value * 10 + (b[k] - '0');
+                if (dfs(i, k + 1, diff - value)) return true;
+            }
+            return false;
+        }
+
+        if (diff > 0) return j < m && dfs(i, j + 1, diff - 1);
+        if (diff < 0) return i < n && dfs(i + 1, j, diff + 1);
+
+        return i < n && j < m && a[i] == b[j] && dfs(i + 1, j + 1, 0);
+    }
 
 public:
     bool possiblyEquals(string s1, string s2) {
-        memset(f, -1, sizeof(f));
-        int m = s1.size(), n = s2.size();
-
-        function<bool(int, int, int, int)> dfs = [&](int i, int j, int which,
-                                                     int rest) -> bool {
-            if (f[i][j][which][rest] != -1) {
-                return f[i][j][which][rest];
-            }
-
-            if (which == 0) {
-                if (j == n) {
-                    return f[i][j][which][rest] = (i == m && !rest);
-                } else if (isalpha(s2[j])) {
-                    if (!rest && i != m && isalpha(s1[i])) {
-                        return f[i][j][which][rest] =
-                                   (s1[i] == s2[j] ? dfs(i + 1, j + 1, 0, 0)
-                                                   : false);
-                    } else {
-                        return f[i][j][which][rest] =
-                                   (rest >= 1 ? dfs(i, j + 1, 0, rest - 1)
-                                              : dfs(i, j + 1, 1, 1));
-                    }
-                } else {
-                    int x = 0, k = j;
-                    while (k < n && isdigit(s2[k])) {
-                        x = x * 10 + (s2[k] - '0');
-                        if ((rest >= x && dfs(i, k + 1, 0, rest - x)) ||
-                            (rest < x && dfs(i, k + 1, 1, x - rest))) {
-                            return f[i][j][which][rest] = true;
-                        }
-                        ++k;
-                    }
-                    return f[i][j][which][rest] = false;
-                }
-            } else {
-                if (i == m) {
-                    return f[i][j][which][rest] = (j == n && !rest);
-                } else if (isalpha(s1[i])) {
-                    if (!rest && j != n && isalpha(s2[j])) {
-                        return f[i][j][which][rest] =
-                                   (s1[i] == s2[j] ? dfs(i + 1, j + 1, 0, 0)
-                                                   : false);
-                    } else {
-                        return f[i][j][which][rest] =
-                                   (rest >= 1 ? dfs(i + 1, j, 1, rest - 1)
-                                              : dfs(i + 1, j, 0, 1));
-                    }
-                } else {
-                    int x = 0, k = i;
-                    while (k < m && isdigit(s1[k])) {
-                        x = x * 10 + (s1[k] - '0');
-                        if ((rest >= x && dfs(k + 1, j, 1, rest - x)) ||
-                            (rest < x && dfs(k + 1, j, 0, x - rest))) {
-                            return f[i][j][which][rest] = true;
-                        }
-                        ++k;
-                    }
-                    return f[i][j][which][rest] = false;
-                }
-            }
-        };
-
-        return dfs(0, 0, 0, 0);
+        a = s1;
+        b = s2;
+        n = a.size();
+        m = b.size();
+        memset(seen, 0, sizeof(seen));
+        return dfs(0, 0, 0);
     }
 };
