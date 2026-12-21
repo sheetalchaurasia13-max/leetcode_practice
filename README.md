@@ -185,6 +185,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0069-sqrtx) |
+| [0222-count-complete-tree-nodes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0300-longest-increasing-subsequence) |
 | [2926-maximum-balanced-subsequence-sum](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2926-maximum-balanced-subsequence-sum) |
@@ -308,6 +309,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0145-binary-tree-postorder-traversal) |
+| [0222-count-complete-tree-nodes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0222-count-complete-tree-nodes) |
 | [0654-maximum-binary-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0654-maximum-binary-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Tree
@@ -320,10 +322,12 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0145-binary-tree-postorder-traversal) |
+| [0222-count-complete-tree-nodes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0222-count-complete-tree-nodes) |
 | [0654-maximum-binary-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0654-maximum-binary-tree) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0287-find-the-duplicate-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
