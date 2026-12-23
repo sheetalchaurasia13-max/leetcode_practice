@@ -86,6 +86,7 @@
 | [0283-move-zeroes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0287-find-the-duplicate-number) |
 | [0844-backspace-string-compare](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0844-backspace-string-compare) |
+| [0925-long-pressed-name](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0925-long-pressed-name) |
 | [1048-longest-string-chain](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1048-longest-string-chain) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3983-subsequence-after-one-replacement) |
@@ -152,6 +153,7 @@
 | [0844-backspace-string-compare](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0925-long-pressed-name](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0925-long-pressed-name) |
 | [1021-remove-outermost-parentheses](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1048-longest-string-chain](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1048-longest-string-chain) |
