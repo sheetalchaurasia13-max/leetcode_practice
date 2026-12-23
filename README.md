@@ -73,6 +73,7 @@
 | [1048-longest-string-chain](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1048-longest-string-chain) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1512-number-of-good-pairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1512-number-of-good-pairs) |
+| [2262-total-appeal-of-a-string](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3934-smallest-unique-subarray](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3934-smallest-unique-subarray) |
@@ -162,6 +163,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2262-total-appeal-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2409-count-days-spent-together) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -245,6 +247,7 @@
 | [1911-maximum-alternating-subsequence-sum](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2262-total-appeal-of-a-string) |
 | [2926-maximum-balanced-subsequence-sum](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2926-maximum-balanced-subsequence-sum) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3665-twisted-mirror-path-count](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3665-twisted-mirror-path-count) |
