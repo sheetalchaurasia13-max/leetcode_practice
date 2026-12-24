@@ -20,6 +20,7 @@
 | [0330-patching-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0330-patching-array) |
 | [0334-increasing-triplet-subsequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0334-increasing-triplet-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0347-top-k-frequent-elements) |
+| [0354-russian-doll-envelopes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0368-largest-divisible-subset) |
 | [0414-third-maximum-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -99,6 +100,7 @@
 | [0169-majority-element](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0347-top-k-frequent-elements) |
+| [0354-russian-doll-envelopes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0368-largest-divisible-subset) |
 | [0414-third-maximum-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -201,6 +203,7 @@
 | [0222-count-complete-tree-nodes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0300-longest-increasing-subsequence) |
+| [0354-russian-doll-envelopes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0354-russian-doll-envelopes) |
 | [2926-maximum-balanced-subsequence-sum](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2926-maximum-balanced-subsequence-sum) |
 | [3934-smallest-unique-subarray](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3934-smallest-unique-subarray) |
 ## Simulation
@@ -241,6 +244,7 @@
 | [0198-house-robber](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0300-longest-increasing-subsequence) |
+| [0354-russian-doll-envelopes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0368-largest-divisible-subset) |
 | [0646-maximum-length-of-pair-chain](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0678-valid-parenthesis-string) |
@@ -355,6 +359,7 @@
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0300-longest-increasing-subsequence) |
 | [0334-increasing-triplet-subsequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0334-increasing-triplet-subsequence) |
+| [0354-russian-doll-envelopes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0354-russian-doll-envelopes) |
 | [0646-maximum-length-of-pair-chain](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0646-maximum-length-of-pair-chain) |
 ## Depth-First Search
 |  |
