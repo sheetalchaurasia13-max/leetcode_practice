@@ -121,6 +121,7 @@
 | [0070-climbing-stairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0368-largest-divisible-subset) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -483,4 +484,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
