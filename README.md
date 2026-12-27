@@ -502,4 +502,8 @@
 | ------- |
 | [1092-shortest-common-supersequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1143-longest-common-subsequence) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
