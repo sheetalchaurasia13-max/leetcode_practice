@@ -11,6 +11,7 @@
 | [0066-plus-one](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0088-merge-sorted-array) |
 | [0119-pascals-triangle-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0119-pascals-triangle-ii) |
+| [0137-single-number-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0137-single-number-ii) |
 | [0169-majority-element](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0213-house-robber-ii) |
@@ -352,6 +353,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0137-single-number-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0287-find-the-duplicate-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0405-convert-a-number-to-hexadecimal) |
