@@ -1,22 +1,19 @@
 class Solution {
 public:
     int minFlips(int a, int b, int c) {
-int flip = 0 ;
-        while(a != 0 || b!=0 || c!= 0){
 
-            if((c & 1) == 1 ){
-                if( ((a&1) == 0) && ((b&1) == 0) )flip++ ;
-            }
-            else {
-                if((a & 1) == 1) flip++;
-                if((b&1) == 1) flip++ ;
-            }
+        int result = ((a|b)^c) ;
 
-            a>>= 1 ; b>>=1 ; c>>=1 ;
+        //  to find the hidden 1 ; 
+        // when a = 1 ans b bits 1 , then a|b = 1 , ans its xor with c with c bits 0 
+        // total flips count 1
+        // 1 0 1 -> a     c -> 0 0 1 
+        // 1 0 0 -> b 
+// a|b  =  1 0 1 
+// a|b ^c= 0 0 1  => 1 0 0  flips required is 1 ; required flips needs 2 ;
 
+int result2 = result & (a&b) ; // a&b will gives that exact bit pos with bit ;
 
-        }
-        return flip;
-        
+return __builtin_popcount(result) + __builtin_popcount(result2) ;        
     }
 };
