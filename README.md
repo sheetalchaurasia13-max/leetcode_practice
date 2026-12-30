@@ -135,6 +135,7 @@
 | [0539-minimum-time-difference](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0539-minimum-time-difference) |
 | [1512-number-of-good-pairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1512-number-of-good-pairs) |
 | [2409-count-days-spent-together](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2409-count-days-spent-together) |
+| [2939-maximum-xor-product](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2939-maximum-xor-product) |
 | [3360-stone-removal-game](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Floyd's Cycle Finding Algorithm
@@ -296,6 +297,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2939-maximum-xor-product](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2939-maximum-xor-product) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bracket Sequences
@@ -368,6 +370,7 @@
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2433-find-the-original-array-of-prefix-xor) |
+| [2939-maximum-xor-product](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2939-maximum-xor-product) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
