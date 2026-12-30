@@ -37,6 +37,7 @@
 | [1048-longest-string-chain](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1048-longest-string-chain) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1254-number-of-closed-islands](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1254-number-of-closed-islands) |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1512-number-of-good-pairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1512-number-of-good-pairs) |
 | [1598-crawler-log-folder](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1598-crawler-log-folder) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1911-maximum-alternating-subsequence-sum) |
@@ -113,6 +114,7 @@
 | [0692-top-k-frequent-words](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0692-top-k-frequent-words) |
 | [0912-sort-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0912-sort-an-array) |
 | [1048-longest-string-chain](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1048-longest-string-chain) |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -192,6 +194,7 @@
 | [0347-top-k-frequent-elements](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0692-top-k-frequent-words) |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1512-number-of-good-pairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1512-number-of-good-pairs) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
@@ -362,6 +365,7 @@
 | [0338-counting-bits](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0338-counting-bits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
