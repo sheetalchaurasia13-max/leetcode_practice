@@ -248,6 +248,7 @@
 | [0198-house-robber](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0300-longest-increasing-subsequence) |
+| [0338-counting-bits](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0338-counting-bits) |
 | [0354-russian-doll-envelopes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0368-largest-divisible-subset) |
 | [0646-maximum-length-of-pair-chain](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0646-maximum-length-of-pair-chain) |
@@ -358,6 +359,7 @@
 | [0137-single-number-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0137-single-number-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0287-find-the-duplicate-number) |
+| [0338-counting-bits](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0338-counting-bits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
