@@ -136,6 +136,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0539-minimum-time-difference](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0539-minimum-time-difference) |
 | [1512-number-of-good-pairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1512-number-of-good-pairs) |
+| [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [2409-count-days-spent-together](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2409-count-days-spent-together) |
 | [2939-maximum-xor-product](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2939-maximum-xor-product) |
 | [3360-stone-removal-game](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3360-stone-removal-game) |
@@ -265,6 +266,7 @@
 | [1048-longest-string-chain](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1143-longest-common-subsequence) |
+| [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -373,6 +375,7 @@
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2939-maximum-xor-product](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2939-maximum-xor-product) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
@@ -507,6 +510,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0070-climbing-stairs) |
+| [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 ## Enumeration
 |  |
 | ------- |
@@ -536,4 +540,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Recursion
+|  |
+| ------- |
+| [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 <!---LeetCode Topics End-->
