@@ -1,5 +1,6 @@
 class Solution {
-public:
+public:    
+
 typedef long long ll ;
     long long wonderfulSubstrings(string word) {
 
@@ -35,3 +36,11 @@ typedef long long ll ;
         return result ;        
     }
 };
+
+auto init = []()
+{ 
+    ios::sync_with_stdio(0);
+    cin.tie(0);
+    cout.tie(0);
+    return 'c';
+}();
