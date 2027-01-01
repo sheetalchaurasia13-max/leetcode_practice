@@ -218,6 +218,7 @@
 | [0035-search-insert-position](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0069-sqrtx) |
 | [0222-count-complete-tree-nodes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0354-russian-doll-envelopes) |
@@ -550,4 +551,8 @@
 |  |
 | ------- |
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
