@@ -5,7 +5,7 @@ class Solution {
 public:
     int firstBadVersion(int n) {
         if(n == 0 || (n == 1 && isBadVersion(n))) return n;
-        int l = 0;
+        int l = 1;
         int r = n;
         while(l <= r){ 
             int mid = l + ((r-l)/2);
