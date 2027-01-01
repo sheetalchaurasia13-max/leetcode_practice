@@ -39,6 +39,7 @@
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1254-number-of-closed-islands](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1254-number-of-closed-islands) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1512-number-of-good-pairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1512-number-of-good-pairs) |
 | [1598-crawler-log-folder](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1598-crawler-log-folder) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1911-maximum-alternating-subsequence-sum) |
@@ -80,6 +81,7 @@
 | [0692-top-k-frequent-words](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0692-top-k-frequent-words) |
 | [1048-longest-string-chain](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1048-longest-string-chain) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1074-number-of-submatrices-that-sum-to-target) |
+| [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1512-number-of-good-pairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1512-number-of-good-pairs) |
 | [1915-number-of-wonderful-substrings](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1915-number-of-wonderful-substrings) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -138,6 +140,7 @@
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0539-minimum-time-difference](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0539-minimum-time-difference) |
+| [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1512-number-of-good-pairs](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1512-number-of-good-pairs) |
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [2409-count-days-spent-together](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2409-count-days-spent-together) |
@@ -327,6 +330,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/0724-find-pivot-index) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1074-number-of-submatrices-that-sum-to-target) |
+| [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1915-number-of-wonderful-substrings](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1915-number-of-wonderful-substrings) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Backtracking
@@ -384,6 +388,7 @@
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [1915-number-of-wonderful-substrings](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1915-number-of-wonderful-substrings) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2433-find-the-original-array-of-prefix-xor) |
