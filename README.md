@@ -56,6 +56,7 @@
 | [2926-maximum-balanced-subsequence-sum](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2926-maximum-balanced-subsequence-sum) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3513-number-of-unique-xor-triplets-i](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -149,6 +150,7 @@
 | [2409-count-days-spent-together](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2409-count-days-spent-together) |
 | [2939-maximum-xor-product](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2939-maximum-xor-product) |
 | [3360-stone-removal-game](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3360-stone-removal-game) |
+| [3513-number-of-unique-xor-triplets-i](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -401,6 +403,7 @@
 | [2683-neighboring-bitwise-xor](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2683-neighboring-bitwise-xor) |
 | [2939-maximum-xor-product](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2939-maximum-xor-product) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
+| [3513-number-of-unique-xor-triplets-i](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
