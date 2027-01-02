@@ -52,6 +52,7 @@
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2553-separate-the-digits-in-an-array](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2553-separate-the-digits-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2683-neighboring-bitwise-xor](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2683-neighboring-bitwise-xor) |
 | [2926-maximum-balanced-subsequence-sum](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2926-maximum-balanced-subsequence-sum) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -397,6 +398,7 @@
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [1915-number-of-wonderful-substrings](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/1915-number-of-wonderful-substrings) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2433-find-the-original-array-of-prefix-xor) |
+| [2683-neighboring-bitwise-xor](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2683-neighboring-bitwise-xor) |
 | [2939-maximum-xor-product](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2939-maximum-xor-product) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sheetalchaurasia13-max/leetcode_practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
